@@ -1,0 +1,19 @@
+.flex-conatainer {
+    height: 100px;
+    background-color: lightslategrey;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+.flex-item {
+    width: calc(
+        25% - 20px
+    );
+    height: 50px;
+    background-color: forestgreen;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 4px;
+}
